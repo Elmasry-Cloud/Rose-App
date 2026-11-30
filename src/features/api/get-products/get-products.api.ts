@@ -7,6 +7,11 @@ export default async function getProducts(params?: Partial<GetApiParams>) {
   return data;
 }
 
+export async function getProductById(id: string, params?: Partial<GetApiParams>) {
+  const data = await getApiData<{ product: Product }>(`products/${id}`, params);
+  return data.product;
+}
+
 export async function getOccasions(params?: Partial<GetApiParams>) {
   const data = await getApiData<GetDataPayload<Occasion2[]>>('occasions', params);
   return data;
