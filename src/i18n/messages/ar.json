@@ -327,6 +327,7 @@
     "ratingsCount": "({count} تقييمات)",
     "addToCart": "أضف إلى السلة",
     "addToWishlist": "أضف إلى المفضلة",
-    "removeFromCart": "إزالة من السلة"
+    "removeFromCart": "إزالة من السلة",
+    "relatedProducts": "منتجات ذات صلة"
   }
 }

@@ -1,16 +1,26 @@
+import { cn } from '../lib/utils';
+
 export default function HeaderSection({
   sectionTitle,
   sectionText,
   id,
   style,
+  className,
 }: {
   sectionTitle?: string;
   sectionText?: string;
   id?: string;
   style?: string;
+  className?: string;
 }) {
   return (
-    <div id={id} className="flex flex-col sm:items-center justify-center gap-2">
+    <div
+      id={id}
+      className={cn(
+        'flex flex-col justify-center gap-2',
+        className ? className : 'sm:items-center'
+      )}
+    >
       {sectionTitle && (
         <h2 className="font-bold w-fit text-base text-ds-text-secondary uppercase tracking-[25%]">
           {sectionTitle}
