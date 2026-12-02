@@ -3,23 +3,25 @@
 import { cn } from '@/shared/lib/utils';
 import { Monitor, Moon, SunMedium } from 'lucide-react';
 import { useTheme } from 'next-themes';
-import { useEffect, useState } from 'react';
+import { useSyncExternalStore } from 'react';
+
+const subscribe = () => () => {};
 
 export function ModeToggle() {
   const { setTheme, theme, resolvedTheme } = useTheme();
-  const [mounted, setMounted] = useState(false);
 
-  useEffect(() => {
-    setTimeout(() => {
-      setMounted(true);
-    });
-  }, []);
+  const mounted = useSyncExternalStore(
+    subscribe,
+    () => true,
+    () => false
+  );
 
-  const systemBg = resolvedTheme === 'dark' ? 'bg-ds-bg-muted' : 'bg-ds-bg-soft';
+  const isDark = mounted && resolvedTheme === 'dark';
+  const systemBg = isDark ? 'bg-ds-bg-muted' : 'bg-ds-bg-soft';
 
   return (
     <div className="h-10 w-fit p-0.75 flex items-center gap-1 text-ds-text-plain rounded-full border border-ds-border-soft bg-ds-bg-plain">
-      {/* Ligh Theme */}
+      {/* Light Theme */}
       <button
         onClick={() => setTheme('light')}
         aria-label="Light theme"
@@ -37,7 +39,7 @@ export function ModeToggle() {
         aria-label="System theme"
         className={cn(
           'theme p-1.25 cursor-pointer rounded-full transition-all',
-          resolvedTheme === 'dark' ? 'hover:bg-ds-bg-muted' : 'hover:bg-ds-bg-soft',
+          isDark ? 'hover:bg-ds-bg-muted' : 'hover:bg-ds-bg-soft',
           mounted && theme === 'system' && systemBg
         )}
       >

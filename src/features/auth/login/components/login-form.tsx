@@ -10,6 +10,7 @@ import { getPathname, Link } from '@/i18n/navigation';
 import { Button } from '@/shared/components/ui/button';
 import useLogin from '../lib/hooks/use-login';
 import { cn } from '@/shared/lib/utils';
+import ErrorMessage from '@/shared/components/error-message';
 
 export default function LoginForm({ className }: { className?: string }) {
   // Translations
@@ -99,7 +100,7 @@ export default function LoginForm({ className }: { className?: string }) {
       </Link>
 
       {/* Error Message */}
-      {error && <p className="text-ds-text-danger">{error.message}</p>}
+      {error && <ErrorMessage message={error.message} />}
 
       {/* Button */}
       <Button
