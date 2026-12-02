@@ -16,7 +16,7 @@ export default async function ProductReviews({ product }: { product: Product }) 
   return (
     <div className="pt-2.5 my-12.5 flex flex-col gap-4">
       {/* Section Title */}
-      <HeaderSection sectionText={t('reviews')} id="reviews-heading" />
+      <HeaderSection sectionText={t('reviews')} id="reviews-heading" className="items-start" />
 
       {/* General Rating */}
       <div className="general-rating flex flex-col gap-1">

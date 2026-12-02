@@ -11,7 +11,9 @@ export const carouselConfig = {
 };
 
 export default async function RelatedProducts({ product }: { product: Product }) {
+  // Translations
   const t = await getTranslations('product-detail');
+
   // Get Related Products by Filter
   const relatedProducts = await getProducts({
     categoryId: product?.categoryId,
@@ -28,7 +30,7 @@ export default async function RelatedProducts({ product }: { product: Product })
       />
 
       {/* Products Carousel */}
-      <div className="p-2.5 mt-4 mb-12.5">
+      <div className="p-2.5 mt-4 mb-25">
         {relatedProducts.data.length > 0 ? (
           <CarouselProduct
             products={relatedProducts.data}
