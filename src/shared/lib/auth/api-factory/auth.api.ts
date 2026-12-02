@@ -18,11 +18,8 @@ export default async function authApiRequest<TFields, TData>({
     },
   });
 
-  // if (!response.ok) throw new Error(`Failed to ${endpoint}`);
-
   const data: IApiResponse<TData> = await response.json();
 
-  // if (!data.status) throw new Error(`Failed to get ${endpoint} response`);
   if (!data.status || !response.ok) throw new Error(data.message);
 
   return data;

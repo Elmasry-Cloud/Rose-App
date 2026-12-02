@@ -314,10 +314,27 @@
     "currency": "EGP",
     "outOfStock": "Out of stock",
     "rating": "Rating",
-    "ratingsCount": "({count} ratings)",
+    "ratingsCount": "({count, plural, one {# rating} other {# ratings}})",
     "addToCart": "Add to cart",
     "addToWishlist": "Add to wishlist",
     "removeFromCart": "Remove from cart",
     "relatedProducts": "Related Products"
+    "reviews": "Product Reviews",
+    "general-rating": "General Rating",
+    "no-ratings": "No ratings yet",
+    "form-login-link": "Please login to be able to review the product",
+    "form-rating": "Your rating:",
+    "form-title": "Title",
+    "form-title-placeholder": "Enter review title",
+    "form-review": "Review",
+    "form-review-placeholder": "What do you think of the product?",
+    "form-button": "Add Review",
+    "form-success": "Review added successfully",
+    "headline-required": "Review title is required",
+    "content-required": "Review content is required",
+    "rating-required": "Please select a rating",
+    "rating-max": "Rating cannot exceed 5 stars",
+    "form-error": "Something went wrong, please try again",
+    "error-already-reviewed": "You have already reviewed this product"
   }
 }

@@ -7,6 +7,7 @@ import RelatedProducts, {
 } from '@/features/product-page/product-details/related-products';
 import CarouselProductSkeleton from '@/shared/components/skeletons/carousel-skeleton';
 import HeaderSection from '@/shared/components/header-section';
+import ProductReviews from '@/features/product-page/product-reviews/product-reviews';
 
 export default async function ProductDetailPage({ params }: { params: Promise<{ id: string }> }) {
   // Params
@@ -39,6 +40,7 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
       >
         <RelatedProducts product={product} />
       </Suspense>
+      <ProductReviews product={product} />
     </div>
   );
 }

@@ -324,10 +324,27 @@
     "currency": "ج.م",
     "outOfStock": "غير متوفر",
     "rating": "التقييم",
-    "ratingsCount": "({count} تقييمات)",
+    "ratingsCount": "({count, plural, one {تقييم واحد} two {تقييمان} few {# تقييمات} many {# تقييمًا} other {# تقييم}})",
     "addToCart": "أضف إلى السلة",
     "addToWishlist": "أضف إلى المفضلة",
     "removeFromCart": "إزالة من السلة",
     "relatedProducts": "منتجات ذات صلة"
+    "reviews": "مراجعات المنتج",
+    "general-rating": "التقييم العام",
+    "no-ratings": "لا توجد تقييمات بعد",
+    "form-login-link": "يرجى تسجيل الدخول لتتمكن من تقييم المنتج",
+    "form-rating": "تقييمك:",
+    "form-title": "العنوان",
+    "form-title-placeholder": "أدخل عنوان المراجعة",
+    "form-review": "المراجعة",
+    "form-review-placeholder": "ما رأيك في المنتج؟",
+    "form-button": "أضف مراجعة",
+    "form-success": "تمت إضافة المراجعة بنجاح",
+    "headline-required": "عنوان المراجعة مطلوب",
+    "content-required": "نص المراجعة مطلوب",
+    "rating-required": "من فضلك اختر تقييمًا",
+    "rating-max": "التقييم لا يمكن أن يزيد عن 5 نجوم",
+    "form-error": "حدث خطأ ما، يرجى المحاولة مرة أخرى",
+    "error-already-reviewed": "لقد قمت بتقييم هذا المنتج بالفعل"
   }
 }
