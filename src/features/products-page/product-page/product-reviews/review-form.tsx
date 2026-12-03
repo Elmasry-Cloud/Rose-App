@@ -11,7 +11,7 @@ import { useTranslations } from 'next-intl';
 import { Controller, useForm } from 'react-hook-form';
 import { zodResolver } from '@hookform/resolvers/zod';
 import StarRating from './star-rating';
-import { useAddReview } from '@/features/product-page/product-reviews/hooks/use-add-review';
+import { useAddReview } from '@/features/products-page/product-page/product-reviews/hooks/use-add-review';
 import { formReviewSchema, TFormReviewSchema } from './types/form-review.schema';
 import ErrorMessage from '@/shared/components/error-message';
 import { toast } from 'sonner';

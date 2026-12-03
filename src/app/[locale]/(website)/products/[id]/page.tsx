@@ -1,10 +1,10 @@
 import { Suspense } from 'react';
 import { notFound } from 'next/navigation';
 import { getProductById } from '@/features/api/get-products/get-products.api';
-import ProductDetails from '@/features/product-page/product-details/product-details';
-import RelatedProducts from '@/features/product-page/product-details/related-products';
+import ProductDetails from '@/features/products-page/product-page/product-details/product-details';
+import RelatedProducts from '@/features/products-page/product-page/product-details/related-products';
 import RelatedProductsSkeleton from '@/shared/components/skeletons/related-products-skeleton';
-import ProductReviews from '@/features/product-page/product-reviews/product-reviews';
+import ProductReviews from '@/features/products-page/product-page/product-reviews/product-reviews';
 
 export default async function ProductDetailPage({ params }: { params: Promise<{ id: string }> }) {
   // Params
