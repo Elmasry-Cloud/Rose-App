@@ -52,6 +52,7 @@ export default function AddToCart({
   return (
     <button
       type="button"
+      suppressHydrationWarning
       aria-pressed={isInCart}
       aria-label={t(isInCart ? 'remove-from-cart' : 'add-to-cart', { title: product.title })}
       disabled={outOfStock}

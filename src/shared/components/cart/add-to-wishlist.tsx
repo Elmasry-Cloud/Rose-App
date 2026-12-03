@@ -51,6 +51,7 @@ export default function AddToWishlist({
   return (
     <button
       type="button"
+      suppressHydrationWarning
       onClick={handleAddToWishlist}
       aria-pressed={isInWishlist}
       aria-label={t(isInWishlist ? 'remove-from-wishlist-label' : 'wishlist-label', {
