@@ -1,6 +1,6 @@
 import HeaderSection from '@/shared/components/header-section';
 import CarouselProductSkeleton from '@/shared/components/skeletons/carousel-skeleton';
-import { carouselConfig } from '@/features/product-page/product-details/related-products';
+import { carouselConfig } from '@/features/products-page/product-page/product-details/related-products';
 
 export default function RelatedProductsSkeleton() {
   return (

@@ -3,7 +3,7 @@ import { GetApiParams, GetDataPayload } from '@/shared/lib/types/params';
 import { Occasion2, Product } from '@/shared/lib/types/get-api-response';
 import IProductReviews, {
   IMetadata,
-} from '@/features/product-page/product-reviews/types/product-reviews';
+} from '@/features/products-page/product-page/product-reviews/types/product-reviews';
 
 export default async function getProducts(params?: Partial<GetApiParams>) {
   const data = await getApiData<GetDataPayload<Product[]>>('products', params);
